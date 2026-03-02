@@ -1,0 +1,41 @@
+{
+  "brand": "The Society",
+  "typography": {
+    "fonts": [
+      {
+        "name": "Tektur",
+        "option": "Option 01",
+        "google_fonts_link": "https://fonts.google.com/specimen/Tektur"
+      },
+      {
+        "name": "Quantico",
+        "option": "Option 02",
+        "google_fonts_link": "https://fonts.google.com/specimen/Quantico"
+      },
+      {
+        "name": "Tomorrow",
+        "option": "Option 03",
+        "google_fonts_link": "https://fonts.google.com/specimen/Tomorrow"
+      },
+      {
+        "name": "Kumbh Sans",
+        "option": "Index/Additional",
+        "google_fonts_link": "https://fonts.google.com/specimen/Kumbh+Sans"
+      }
+    ]
+  },
+  "color_palette": {
+    "option_01": [
+      "#ffa600",
+      "#ed2224",
+      "#fefce3"
+    ],
+    "option_02": [
+      "#ba141a",
+      "#820f71",
+      "#491d74",
+      "#faa61a",
+      "#880b10"
+    ]
+  }
+}
